@@ -1,0 +1,29 @@
+# Environment
+worker_env/
+__pycache__/
+*.pyc
+.Python
+*.egg-info/
+*.egg
+
+# Credentials (SENSITIVE)
+credentials.json
+
+# Large files
+*.mp4
+*.pt
+*.pth
+yolov8n.pt
+worker1.mp4
+output.mp4
+
+# OS files
+.DS_Store
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
