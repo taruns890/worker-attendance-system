@@ -10,12 +10,12 @@ __pycache__/
 credentials.json
 
 # Large files
-*.mp4
 *.pt
 *.pth
 yolov8n.pt
 worker1.mp4
-output.mp4
+
+# Keep output.mp4 (tracked)
 
 # OS files
 .DS_Store
